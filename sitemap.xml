@@ -1,15 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jkcorpservicecenter.in/</loc>
-    <priority>1.00</priority>
+    <loc>https://koradiyadhruv.github.io/JKCORP-SERVICES-CENTER/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://jkcorpservicecenter.in/#services</loc>
-    <priority>0.80</priority>
+    <loc>https://koradiyadhruv.github.io/JKCORP-SERVICES-CENTER/privacy-policy.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://jkcorpservicecenter.in/#contact</loc>
-    <priority>0.64</priority>
+    <loc>https://koradiyadhruv.github.io/JKCORP-SERVICES-CENTER/terms.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://koradiyadhruv.github.io/JKCORP-SERVICES-CENTER/security.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>

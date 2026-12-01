@@ -1,4 +1,4 @@
 User-agent: *
-Allow: *
+Allow: /
 
-Sitemap: https://jkcorpservicecenter.in/sitemap.xml
+Sitemap: https://koradiyadhruv.github.io/JKCORP-SERVICES-CENTER/sitemap.xml
