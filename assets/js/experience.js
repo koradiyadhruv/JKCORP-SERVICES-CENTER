@@ -79,4 +79,11 @@
     dock.innerHTML = '<a href="tel:+916354616851">ફોન કરો</a><a href="#booking">મુલાકાત બુક કરો</a>';
     document.body.append(dock);
   }
+
+  // Register the PWA on the GitHub Pages project-site scope.
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(() => {});
+    }, { once: true });
+  }
 })();
