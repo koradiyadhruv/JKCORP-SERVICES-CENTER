@@ -3,12 +3,13 @@
   "short_name": "JKCORP",
   "description": "Government documentation and digital service assistance in Amreli, Gujarat.",
   "lang": "gu",
-  "start_url": "/",
-  "scope": "/",
+  "id": "/JKCORP-SERVICES-CENTER/",
+  "start_url": "/JKCORP-SERVICES-CENTER/",
+  "scope": "/JKCORP-SERVICES-CENTER/",
   "display": "standalone",
   "background_color": "#f4f7fb",
   "theme_color": "#0b5ed7",
   "icons": [
-    { "src": "/assets/images/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+    { "src": "/JKCORP-SERVICES-CENTER/assets/images/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
   ]
 }
