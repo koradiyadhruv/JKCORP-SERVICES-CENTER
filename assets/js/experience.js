@@ -87,9 +87,11 @@
     }
     search.addEventListener('input', updateCards);
     languageSelect?.addEventListener('change', () => {
-      search.placeholder = search.getAttribute('aria-label') = language().search;
-      filters.setAttribute('aria-label', language().filters);
-      buttons.forEach(button => { button.textContent = language()[button.dataset.category]; });
+      const text = language();
+      search.placeholder = text.search;
+      search.setAttribute('aria-label', text.search);
+      filters.setAttribute('aria-label', text.filters);
+      buttons.forEach(button => { button.textContent = text[button.dataset.category]; });
       updateCards();
     });
     updateCards();
