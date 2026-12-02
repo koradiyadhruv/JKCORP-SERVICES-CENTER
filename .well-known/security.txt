@@ -1,6 +1,4 @@
-# security.txt for JKCORP Service Center
-Contact: mailto:kordiyadhruv@gmail.com
-Encryption: https://jkcorpservicecenter.in/pgp-key.txt
-Acknowledgements: https://jkcorpservicecenter.in/security-acknowledgements.html
+# security.txt for JKCORP Service Centre
+Contact: mailto:jkcorp.official@gmail.com
 Preferred-Languages: en, gu
 Expires: 2027-01-01T00:00:00Z

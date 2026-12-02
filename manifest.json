@@ -1,21 +1,21 @@
 {
   "id":"/JKCORP-SERVICES-CENTER/",
-  "name":"JKCORP Service Center",
+  "name":"JKCORP Service Centre",
   "short_name":"JKCORP",
-  "description":"Government documentation and digital service assistance in Amreli, Gujarat.",
+  "description":"Government document and digital service assistance in Sarangpur, Gujarat.",
   "lang":"gu-IN",
   "start_url":"/JKCORP-SERVICES-CENTER/",
   "scope":"/JKCORP-SERVICES-CENTER/",
   "display":"standalone",
   "display_override":["standalone","minimal-ui"],
   "orientation":"portrait-primary",
-  "background_color":"#f4f7fb",
-  "theme_color":"#0b5ed7",
+  "background_color":"#f5f8fc",
+  "theme_color":"#0b2747",
   "categories":["business","utilities"],
   "prefer_related_applications":false,
   "icons":[{"src":"/JKCORP-SERVICES-CENTER/assets/images/logo.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}],
   "shortcuts":[
-    {"name":"Book a visit","short_name":"Booking","url":"/JKCORP-SERVICES-CENTER/#booking","icons":[{"src":"/JKCORP-SERVICES-CENTER/assets/images/logo.svg","sizes":"any","type":"image/svg+xml"}]},
+    {"name":"Request a visit","short_name":"Booking","url":"/JKCORP-SERVICES-CENTER/#booking","icons":[{"src":"/JKCORP-SERVICES-CENTER/assets/images/logo.svg","sizes":"any","type":"image/svg+xml"}]},
     {"name":"Contact JKCORP","short_name":"Contact","url":"/JKCORP-SERVICES-CENTER/#contact","icons":[{"src":"/JKCORP-SERVICES-CENTER/assets/images/logo.svg","sizes":"any","type":"image/svg+xml"}]}
   ]
 }
